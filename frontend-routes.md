@@ -1,7 +1,7 @@
 # Frontend Routes
 - Root
   - App
-    - NavBar
+    - Nav
     - (Main Component)
     - Footer
 
@@ -9,7 +9,7 @@
 The following routes will render components between `NavBar` and `Footer`:
 
 - `/`
-- Splash with Events Index
+  - Splash with Events Index
 - `/signup`
   - `SessionForm`
 - `/signin`
@@ -25,4 +25,4 @@ The following routes will render components between `NavBar` and `Footer`:
     - `RegistrationIndexItem`
 - `/users/:userId/bookmarks/`
   - `BookmarkIndex`
-    ` BookmarkIndexItem`
+    - ` BookmarkIndexItem`
