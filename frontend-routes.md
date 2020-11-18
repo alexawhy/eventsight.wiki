@@ -10,10 +10,12 @@ The following routes will render components between `Nav` and `Footer`:
 
 - `/`
   - Splash with Events Index
-- `/signup`
-  - `SessionForm`
 - `/signin`
   - `SessionForm`
+- `/signin/signup`
+  - `SignUpForm`
+- `/signin/login`
+  - `LoginForm`
 - `/events/create`
   - `EventForm`
 - `/events/:eventId`
