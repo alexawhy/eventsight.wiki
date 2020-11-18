@@ -6,7 +6,7 @@
     - Footer
 
 ---
-The following routes will render components between `NavBar` and `Footer`:
+The following routes will render components between `Nav` and `Footer`:
 
 - `/`
   - Splash with Events Index
