@@ -60,7 +60,7 @@
     eventModal: true/false;
   },
   errors: {
-    login: ["Incorrect username/password"],
+    session: ["Incorrect username/password"],
     eventForm: ["Event title cannot be blank", "Event venue cannot be blank"],
   },
   session: {currentUserId: 1}
