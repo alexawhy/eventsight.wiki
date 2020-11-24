@@ -20,7 +20,10 @@ The following routes will render components between `Nav` and `Footer`:
   - `EventShow`
 - `/events/:eventId/edit`
   - `EventForm`
-- `/users/:userId/`
+- `/users/:userId/events`
+  - `OrganizedEventsIndex`
+    - `OrganizedEventsIndexItem`
+- `/users/:userId/registrations`
   - `RegistrationIndex`
     - `RegistrationIndexItem`
 - `/users/:userId/bookmarks/`
