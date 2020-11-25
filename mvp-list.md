@@ -17,7 +17,7 @@
 **2020/11/19 - 2020/11/20**
 - All users can browse the events index page
 - Logged in users can create/edit/delete event they organized
-- Logged in users can view the registrations index page
+- Logged in users can view their organized events index page
 
 ## 4. Events Registration (2 Days)
 **2020/11/21 - 2020/11/22**
