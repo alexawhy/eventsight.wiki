@@ -22,7 +22,7 @@
 
 ### `registrations`
 - `POST /api/events/:event_id/registrations` - creates registration
-- `DELETE /api/registrations` - deletes registrations
+- `DELETE /api/events/:event_id/registrations/:id` - deletes registrations
 
 ### `bookmarks`
 - `POST /api/events/:event:_id/bookmarks` - bookmark an event
