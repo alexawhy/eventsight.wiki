@@ -57,7 +57,7 @@
     },
   },
   ui: {
-    eventModal: true/false;
+    eventModal: null;
   },
   errors: {
     session: ["Incorrect username/password"],
